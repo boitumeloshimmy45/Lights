@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kealeboga Lighting & Electrical - Certified Installation & Safety</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* --- Reset and Global Styles --- */
+        :root {
+            --primary-color: #004d99; /* Deep technical blue (Safety/Trust) */
+            --accent-color: #ffb703; /* Bright Gold/Amber (Light/Illumination) */
+            --secondary-color: #1a1a1a; /* Very dark text/header color */
+            --light-bg: #666362; /* Softer, very light blue-gray for background */
+            --text-color: #444;
+            --white: #ffffff;
+            --accent-bg: #d7e2f1; /* Slightly darker accent blue for sections */
+            --footer-bg: #1a1a1a; /* Darker footer */
+            --footer-text: #cccccc; /* Lighter gray for footer text */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif; 
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-bg); /* Changed body background */
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--primary-color);
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: var(--accent-color); /* Hover to light color */
+        }
+
+        /* --- Header & Navigation --- */
+        .header {
+            background: var(--white); /* Header remains white for contrast */
+            border-bottom: 3px solid var(--primary-color);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 15px; /* Reduced space slightly */
+        }
+
+        .header-logo img { /* Styling for your actual logo image */
+            width: 60px; /* Adjusted size */
+            height: 60px; /* Adjusted size */
+            object-fit: contain; /* Ensures logo is fully visible */
+            border-radius: 4px; /* Slight roundness for a modern touch */
+            background-color: var(--white); /* Ensure logo background is white if transparent */
+            padding: 2px;
+        }
+
+        .logo {
+            font-family: 'Arial Black', sans-serif;
+            font-size: 1.8em;
+            font-weight: 900;
+            color: var(--secondary-color);
+        }
+        
+        .logo span {
+            color: var(--primary-color); /* Deep Blue */
+            font-weight: normal;
+            font-size: 0.8em;
+        }
+
+        .nav ul {
+            list-style: none;
+            display: flex;
+            gap: 12px; /* Adjusted space between navigation buttons */
+        }
+
+        .nav ul li a {
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-size: 0.9em;
+            
+            /* Button Styling */
+            display: inline-block;
+            padding: 10px 18px; /* Slightly more padding */
+            border: 2px solid var(--primary-color);
+            border-radius: 5px; /* Slightly more rounded corners */
+            color: var(--primary-color);
+            background-color: transparent;
+            transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+        }
+        
+        .nav ul li a:hover {
+            background-color: var(--primary-color);
+            color: var(--white);
+            border-color: var(--primary-color);
+        }
+
+        /* --- Hero Section (Focus on Electrical Service) --- */
+        .hero {
+background-image: url('./Katlego/hero.jpeg'); /* Assumes hero.jpeg is in the Katlego folder */color: var(--white);
+            text-align: center;
+            padding: 150px 20px;
+            margin-bottom: 50px;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.9);
+        }
+
+        .hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 300;
+    
+    /* FIX: Changed text color to your dark secondary color (black) */
+    color: var(--secondary-color);
+    
+    /* Using a strong WHITE/LIGHT shadow to make the dark text pop off the image */
+    text-shadow: 
+        0 0 5px rgba(255, 255, 255, 0.8), /* Bright, tight shadow */
+        0 0 10px rgba(255, 255, 255, 0.5); /* Wider, softer shadow */
+}
+        .btn-primary {
+            display: inline-block;
+            background: var(--accent-color); 
+            color: var(--secondary-color);
+            padding: 12px 35px;
+            border: 2px solid var(--accent-color);
+            border-radius: 4px;
+            font-size: 1.1em;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-color);
+            color: var(--white);
+            border-color: var(--primary-color);
+        }
+
+        /* --- Main Content Layout --- */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            color: var(--secondary-color);
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* --- Services Overview --- */
+        .services {
+            background-color: var(--accent-bg); /* Used accent-bg here */
+            padding: 60px 0;
+            margin-bottom: 50px;
+            text-align: center;
+            border-radius: 8px; /* Added slight rounding */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08); /* Added shadow */
+        }
+
+        .services p {
+            max-width: 900px;
+            margin: 0 auto 30px auto;
+            font-size: 1.1em;
+        }
+
+        /* --- Design Catalog Grid --- */
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .catalog-item {
+            background-color: var(--white); /* Ensure catalog items have white background */
+            border: 1px solid #ddd;
+            border-radius: 8px; /* Slightly more rounded */
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Slightly more prominent shadow */
+            transition: transform 0.3s ease, box-shadow 0.3s; /* Added transform for subtle lift */
+        }
+
+        .catalog-item:hover {
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            transform: translateY(-5px); /* Lifts on hover */
+        }
+
+        .catalog-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .catalog-info {
+            padding: 20px 15px;
+        }
+
+        .catalog-info h3 {
+            font-size: 1.4em;
+            margin-bottom: 8px;
+            color: var(--primary-color);
+        }
+
+        .catalog-info p {
+            font-size: 0.9em;
+            color: var(--text-color);
+            margin-bottom: 15px;
+        }
+
+        .catalog-info a {
+            display: inline-block;
+            background: var(--secondary-color);
+            color: var(--white);
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.85em;
+            text-transform: uppercase;
+        }
+        
+        .catalog-info a:hover {
+            background: var(--accent-color); 
+            color: var(--secondary-color);
+        }
+
+        /* --- Call to Action --- */
+        .cta {
+            text-align: center;
+            padding: 80px 20px;
+            background-color: var(--accent-bg); /* Used accent-bg here */
+            margin-bottom: 0;
+            border-top: 5px double var(--primary-color);
+            border-bottom: 5px double var(--primary-color); /* Added bottom border */
+            border-radius: 8px; /* Added rounding */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+        
+        .cta h2 {
+            font-size: 2.2em;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        /* --- Footer --- */
+        .footer {
+            background: var(--footer-bg); /* Darker footer background */
+            color: var(--footer-text); /* Lighter text for contrast */
+            padding: 40px 0; /* More padding for professionalism */
+            font-size: 0.95em;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: row; /* Ensure horizontal layout */
+            justify-content: space-between;
+            align-items: center; /* Vertically align content */
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex-wrap: wrap; /* Allow wrapping on smaller screens */
+            gap: 20px; /* Gap for wrap */
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px; /* Space out links more */
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--accent-color); 
+            transition: color 0.3s;
+            padding: 5px 0; /* Add padding for clickable area */
+        }
+        
+        .footer-links a:hover {
+            color: var(--white); /* White hover for better contrast */
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px; /* Space out social icons */
+        }
+
+        .social-icons a {
+            color: var(--footer-text); /* Initial color for social icons */
+            font-size: 1.6em; /* Slightly larger icons */
+            transition: color 0.3s;
+            display: inline-flex; /* For better centering of icons */
+            align-items: center;
+            justify-content: center;
+            width: 35px; /* Define size for a more uniform look */
+            height: 35px;
+        }
+        
+        .social-icons a:hover {
+            color: var(--accent-color);
+            transform: scale(1.1); /* Subtle grow effect */
+        }
+        
+        .copyright {
+            margin-top: 25px; /* More space above copyright */
+            padding-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.15); /* Slightly stronger separator */
+            text-align: center; /* Ensure copyright is centered */
+            width: 100%; /* Take full width */
+            color: var(--footer-text);
+        }
+    
+    .hero-section {
+    /* 1. Set the image path */
+    background-image: url('hero.jpeg');
+
+    /* 2. Control how the image looks */
+    background-size: cover;          /* Ensures the image covers the entire container */
+    background-position: center;     /* Centers the image in the container */
+    background-repeat: no-repeat;    /* Prevents the image from tiling */
+
+    /* 3. Define the size of your hero section (adjust these values as needed) */
+    width: 100%;                     /* Full width of the screen */
+    height: 500px;                   /* Example height, choose what looks best */
+    
+    /* 4. Optional: Add a subtle overlay to make the logo and text stand out */
+    position: relative;
+    z-index: 1; /* This will be the base layer */
+}
+
+/* Optional: Adding an overlay for better contrast */
+.hero-section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2); /* 20% transparent black overlay */
+    z-index: 2; /* Place the overlay above the image */
+}
+
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-left">
+            <a href="#" class="header-logo"> <img src="./Katlego/logo.jpg" alt="Kealeboga Lighting & Electrical Logo"/>
+            </a>
+              </div>
+        
+        <nav class="nav">
+            <ul>
+                <li><a href="#services">Why Us</a></li>
+                <li><a href="#catalog">Catalog</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Lighting And Electrical Solutions</h1>
+        <p>Kealeboga offers licensed electrical expertise for sophisticated lighting systems, flawless fixture setup, and code-compliant wiring in your home.</p>
+        <a href="#contact" class="btn-primary">Request an Electrical Consultation</a>
+    </section>
+    
+    
+
+    <section id="services" class="container services"> <h2 class="section-title">The Kealeboga Electrical Advantage</h2>
+        <p>We are a certified electrical service first. This means your lighting project is handled with unparalleled attention to load calculation, circuit integrity, and local safety codes. We don't just hang lights; we ensure the entire system is safe, efficient, and future-ready.</p>
+        <a href="#" class="btn-primary" style="font-size:0.9em; padding: 10px 25px;">Our Safety Commitment</a>
+    </section>
+
+    <section id="catalog" class="container">
+        <h2 class="section-title">Explore Your Fixture Choices</h2>
+        <p style="text-align: center; font-style: italic; margin-bottom: 40px;">Select the style you desire. We provide the certified electrical installation for flawless function and finish.</p>
+
+        <div class="catalog-grid">
+            
+            <div class="catalog-item">
+                <img src="./Katlego/Pedant.jpg" alt="Pendant Lights">
+                <div class="catalog-info">
+                    <h3>Pendant Lights</h3>
+                    <p>Precise wiring for clusters and linear systems, ensuring balanced loads and secure ceiling box installation.</p>
+                    <a href="#">See Electrical Focus</a>
+                </div>
+            </div>
+
+            <div class="catalog-item">
+                <img src="./Katlego/Chandelier.jpg" alt="Chandeliers">
+                <div class="catalog-info">
+                    <h3>Chandeliers</h3>
+                    <p>Installing necessary structural support and dedicated circuits for heavy or high-amperage decorative fixtures.</p>
+                    <a href="#">See Electrical Focus</a>
+                </div>
+            </div>
+
+            <div class="catalog-item">
+                <img src="./Katlego/downlights.png" alt="Downlights">
+                <div class="catalog-info">
+                    <h3>Downlights (Recessed)</h3>
+                    <p>Expert installation of IC (Insulation Contact) rated fixtures and moisture-proof connections for wet areas.</p>
+                    <a href="#">See Electrical Focus</a>
+                </div>
+            </div>
+            
+            <div class="catalog-item">
+                <img src="./Katlego/wall.jpg" alt="Wall Lights">
+                <div class="catalog-info">
+                    <h3>Wall Lights</h3>
+                    <p>Running new electrical lines and setting flush junction boxes for perfectly centered and hardwired sconces.</p>
+                    <a href="#">See Electrical Focus</a>
+                </div>
+            </div>
+            
+             <div class="catalog-item">
+                <img src="./Katlego/task.jpg" alt="Floor Standing Lights">
+                <div class="catalog-info">
+                    <h3>Task Lighting</h3>
+                    <p>Installation of hidden floor outlets and dedicated circuits to power standing lamps without visible cords.</p>
+                    <a href="#">See Electrical Focus</a>
+                </div>
+            </div>
+            
+             <div class="catalog-item">
+                <img src="./Katlego/track.png" alt="Track Lights">
+                <div class="catalog-info">
+                    <h3>Track & Rail Systems</h3>
+                    <p>Installing systems on dedicated circuits and verifying transformer capacity for optimal, flicker-free operation.</p>
+                    <a href="#">See Electrical Focus</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="container cta"> <h2>Schedule Your Certified Electrical Installation</h2>
+        <p style="font-size: 1.1em; max-width: 700px; margin: 0 auto 30px auto; color: var(--secondary-color);">Choose Kealeboga Lighting & Electrical for guaranteed **safety, compliance, and flawless illumination** in your home.</p>
+        <a href="#" class="btn-primary">Get a Detailed Project Quote</a>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#">Service Guarantee</a>
+                <a href="#">License Info</a>
+                <a href="#contact">Book Now</a>
+            </div>
+            
+            <div class="social-icons">
+                <a href="https://www.facebook.com/Kealebogalightingandeletrical/photos/" target="_blank" aria-label="Find us on Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/kealebogalighting_ltd?igsh=c3FvaHg4OTFoNHph" target="_blank" aria-label="Find us on Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@kealeboga_lighting?_t=ZS-90FKtkzP048&_r=1" target="_blank" aria-label="Find us on TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Kealeboga Lighting & Electrical. All rights reserved. Licensed & Insured.
+        </div>
+    </footer>
+
+</body>
+</html>
